@@ -2,8 +2,10 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://surflessonhonolulu.com/</loc>
-    <lastmod>2026-10-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
-  </urlset>
+    <url><loc>https://surflessonhonolulu.com/waikiki-surf-breaks-for-beginners/</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://surflessonhonolulu.com/first-surf-lesson-what-to-expect/</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
+</urlset>
