@@ -37,7 +37,7 @@
     :root {
       --navy:#0a1628;--deep-blue:#0d2444;--ocean:#1a4a7a;--sky:#2d7dd2;--foam:#e8f4f8;
       --white:#ffffff;--gold:#f4c430;--gold-deep:#d4a017;--coral:#ff6b47;--sand:#f5e6c8;
-      --text-dark:#0a1628;--text-mid:#3d5166;--text-light:#6b8299;
+      --text-dark:#0a1628;--text-mid:#3d5166;--text-light:#5d748c;
     }
     *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
     html{scroll-behavior:smooth}
@@ -50,7 +50,7 @@
     nav.desktop-nav{display:flex;align-items:center;gap:32px}
     nav.desktop-nav a{font-family:'DM Sans',sans-serif;font-size:14px;font-weight:500;color:var(--text-dark);text-decoration:none;letter-spacing:0.04em;text-transform:uppercase;transition:color 0.2s}
     nav.desktop-nav a:hover{color:var(--sky)}
-    .nav-cta{background:var(--coral);color:var(--white)!important;padding:10px 22px;border-radius:4px;font-weight:600!important;transition:background 0.2s,transform 0.1s!important}
+    .nav-cta{background:#c8411d;color:var(--white)!important;padding:10px 22px;border-radius:4px;font-weight:600!important;transition:background 0.2s,transform 0.1s!important}
     .nav-cta:hover{background:#e85530!important;transform:translateY(-1px)}
     .hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:8px;background:none;border:none}
     .hamburger span{display:block;width:24px;height:2px;background:var(--navy);border-radius:2px;transition:all 0.3s ease}
@@ -62,7 +62,7 @@
     .mobile-nav a{font-family:'DM Sans',sans-serif;font-size:16px;font-weight:500;color:var(--text-dark);text-decoration:none;padding:14px 0;border-bottom:1px solid rgba(10,22,40,0.08);letter-spacing:0.03em;text-transform:uppercase;transition:color 0.2s}
     .mobile-nav a:hover{color:var(--sky)}
     .mob-phone{color:var(--sky)!important;font-weight:600;margin-top:8px}
-    .mob-cta{margin-top:16px;background:var(--coral);color:var(--white)!important;text-align:center;padding:14px;border-radius:4px;border-bottom:none!important;font-weight:600!important}
+    .mob-cta{margin-top:16px;background:#c8411d;color:var(--white)!important;text-align:center;padding:14px;border-radius:4px;border-bottom:none!important;font-weight:600!important}
 
     /* HERO */
     .hero{position:relative;height:100vh;min-height:640px;overflow:hidden;display:flex;align-items:center}
@@ -75,8 +75,8 @@
     .hero h1 em{font-style:italic;color:var(--gold)}
     .hero-sub{font-size:clamp(16px,2.2vw,20px);font-weight:300;color:rgba(255,255,255,0.88);max-width:560px;line-height:1.6;margin-bottom:40px;opacity:0;animation:fadeUp 0.9s ease 0.5s forwards}
     .hero-ctas{display:flex;gap:16px;flex-wrap:wrap;opacity:0;animation:fadeUp 0.9s ease 0.65s forwards}
-    .btn-primary{display:inline-flex;align-items:center;gap:8px;background:var(--coral);color:var(--white);font-family:'DM Sans',sans-serif;font-size:16px;font-weight:600;padding:16px 32px;border-radius:4px;text-decoration:none;letter-spacing:0.02em;transition:background 0.2s,transform 0.15s,box-shadow 0.2s;box-shadow:0 4px 20px rgba(255,107,71,0.4)}
-    .btn-primary:hover{background:#e85530;transform:translateY(-2px);box-shadow:0 8px 28px rgba(255,107,71,0.5)}
+    .btn-primary{display:inline-flex;align-items:center;gap:8px;background:#c8411d;color:var(--white);font-family:'DM Sans',sans-serif;font-size:16px;font-weight:600;padding:16px 32px;border-radius:4px;text-decoration:none;letter-spacing:0.02em;transition:background 0.2s,transform 0.15s,box-shadow 0.2s;box-shadow:0 4px 20px rgba(255,107,71,0.4)}
+    .btn-primary:hover{background:#ad3716;transform:translateY(-2px);box-shadow:0 8px 28px rgba(255,107,71,0.5)}
     .btn-secondary{display:inline-flex;align-items:center;gap:8px;background:transparent;color:var(--white);font-family:'DM Sans',sans-serif;font-size:16px;font-weight:500;padding:16px 28px;border-radius:4px;text-decoration:none;border:1.5px solid rgba(255,255,255,0.5);transition:border-color 0.2s,background 0.2s,color 0.2s}
     .btn-secondary:hover{border-color:var(--gold);color:var(--gold);background:rgba(244,196,48,0.08)}
     .scroll-hint{position:absolute;bottom:36px;left:50%;transform:translateX(-50%);z-index:2;display:flex;flex-direction:column;align-items:center;gap:8px;opacity:0;animation:fadeIn 1s ease 1.4s forwards}
@@ -127,7 +127,7 @@
     .business-callout p{font-size:14px;color:rgba(255,255,255,0.65);line-height:1.6;margin:0}
     .business-callout a{color:var(--gold);text-decoration:none}
     .business-callout a:hover{text-decoration:underline}
-    .callout-cta{display:inline-flex;align-items:center;gap:6px;background:var(--coral);color:var(--white);font-family:'DM Sans',sans-serif;font-weight:600;font-size:14px;padding:12px 22px;border-radius:4px;text-decoration:none;white-space:nowrap;transition:background 0.2s;flex-shrink:0}
+    .callout-cta{display:inline-flex;align-items:center;gap:6px;background:#c8411d;color:var(--white);font-family:'DM Sans',sans-serif;font-weight:600;font-size:14px;padding:12px 22px;border-radius:4px;text-decoration:none;white-space:nowrap;transition:background 0.2s;flex-shrink:0}
     .callout-cta:hover{background:#e85530;color:var(--white)}
     /* MID-EDITORIAL AD — also fixed */
     .editorial-ad-mid{margin:36px 0;border-radius:8px;overflow:hidden}
@@ -239,7 +239,7 @@
     .form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--gold)}
     .form-group input::placeholder,.form-group textarea::placeholder{color:rgba(255,255,255,0.3)}
     .form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-    .form-submit-btn{width:100%;background:var(--coral);color:var(--white);font-family:'DM Sans',sans-serif;font-size:15px;font-weight:600;padding:14px;border:none;border-radius:6px;cursor:pointer;letter-spacing:0.02em;margin-top:6px;transition:background 0.2s,transform 0.1s}
+    .form-submit-btn{width:100%;background:#c8411d;color:var(--white);font-family:'DM Sans',sans-serif;font-size:15px;font-weight:600;padding:14px;border:none;border-radius:6px;cursor:pointer;letter-spacing:0.02em;margin-top:6px;transition:background 0.2s,transform 0.1s}
     .form-submit-btn:hover{background:#e85530;transform:translateY(-1px)}
     .honey{display:none!important}
 
@@ -275,7 +275,7 @@
     .footer-grid{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:48px;margin-bottom:48px}
     .footer-brand img{height:52px;max-width:400px;margin-bottom:16px;display:block;object-fit:contain}
     .footer-brand p{font-size:13px;line-height:1.75;color:var(--text-mid);max-width:280px}
-    .footer-col h4{font-family:'Space Mono',monospace;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:var(--sky);margin-bottom:18px;font-weight:700}
+    .footer-col h4{font-family:'Space Mono',monospace;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#2270c0;margin-bottom:18px;font-weight:700}
     .footer-col a{display:block;font-size:13px;color:var(--text-mid);text-decoration:none;margin-bottom:10px;transition:color 0.2s}
     .footer-col a:hover{color:var(--navy)}
     .footer-bottom{max-width:1200px;margin:0 auto;padding-top:24px;border-top:1px solid #e0ecf5;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px}
@@ -373,6 +373,11 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Service","@id":"https://surflessonhonolulu.com/get-featured/#service","name":"Featured operator listing","serviceType":"Featured listing for tour, dive and charter operators","description":"A surf lesson is often the first thing a Waikīkī visitor books. Featured puts your school near the top of the guide with a lesson photo and a direct booking link.","provider":{"@type":"Organization","name":"Surf Lessons Honolulu","url":"https://surflessonhonolulu.com/","telephone":"+1-800-481-8638","parentOrganization":{"@type":"Organization","name":"Eye To Ad Media","url":"https://www.eyetoad.com/"}},"areaServed":"Honolulu, Hawaii","offers":[{"@type":"Offer","name":"Featured listing (monthly)","sku":"TOUR-FEATURED-M","price":"29.00","priceCurrency":"USD","priceSpecification":{"@type":"UnitPriceSpecification","price":"29.00","priceCurrency":"USD","billingDuration":"P1M","unitText":"month"},"availability":"https://schema.org/InStock","url":"https://surflessonhonolulu.com/get-featured/#plans"}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Surf Lessons Honolulu","item":"https://surflessonhonolulu.com/"},{"@type":"ListItem","position":2,"name":"Get featured","item":"https://surflessonhonolulu.com/get-featured/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is there a free option?","acceptedAnswer":{"@type":"Answer","text":"Yes. A basic listing on Surf Lessons Honolulu is free for surf schools and instructors serving Honolulu and Waikīkī. We verify every operator first. Featured is an optional upgrade at $29 a month."}},{"@type":"Question","name":"What exactly do I get with Featured?","acceptedAnswer":{"@type":"Answer","text":"A top spot in the surf lesson guide on Surf Lessons Honolulu, a Featured badge, one photo, a short pitch in your words and a direct link to your booking page. You can swap the photo or pitch whenever your season or offer changes."}},{"@type":"Question","name":"Will Featured guarantee bookings?","acceptedAnswer":{"@type":"Answer","text":"No. We promise the placement and the work behind it, not a number of bookings. Visitors still decide based on your reviews, price, safety record and how easy you are to book."}},{"@type":"Question","name":"How is a paid spot labeled?","acceptedAnswer":{"@type":"Answer","text":"Every paid placement shows a visible Featured badge, and the link to your site is marked rel=\"sponsored\". That keeps the guide honest for readers and within search engine rules, and it protects your own site too."}},{"@type":"Question","name":"Can I cancel?","acceptedAnswer":{"@type":"Answer","text":"Yes. Give 30 days’ written notice at eyetoad.com/cancel/ or info@eyetoad.com. Your spot stays live through the notice period and then returns to a basic listing; charges during the notice period still apply. All sales are final."}}]}]}</script>
 <script src="https://usabusinesssearch.com/secure-checkout/checkout.js" defer></script>
 <script src="/lead-send.js" defer></script>
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script src="/install.js" defer></script>
 </head>
 <body>
 
@@ -459,8 +464,8 @@
   <label>Anything we should know? (optional)<textarea name="message" rows="4"></textarea></label>
   <button class="scx-btn" type="submit">Request my free listing</button>
   <p class="scx-note" id="scx-form-msg" role="status" aria-live="polite">We reply within one business day and only use your details to set up your listing.</p>
-</form>
-<script>(function(){var f=document.getElementById('scx-free-form');if(!f)return;var t0=Date.now();f.action='https://clients.eyetoad.com/lead/send.php#'+f.getAttribute('data-a')+'@'+f.getAttribute('data-b');f.addEventListener('submit',function(e){if(Date.now()-t0<3000||(f._honey&&f._honey.value)){e.preventDefault();var m=document.getElementById('scx-form-msg');if(m)m.textContent='One moment, please check your details and try again.';}});if(/[?&]sent=1/.test(location.search)){var m=document.getElementById('scx-form-msg');if(m)m.textContent='Thanks, we got your request. We will reply within one business day.';}})();</script>
+<p class="form-legal" style="font-size:14px;line-height:1.5;margin:12px 0 0;grid-column:1/-1;flex-basis:100%">By sending this, you agree we may call, text or email you about your request. Reply STOP to any text to opt out. Consent is not a condition of purchase. <a href="/privacy/" style="color:inherit;text-decoration:underline">Privacy policy</a>.</p></form>
+<script>(function(){var f=document.getElementById('scx-free-form');if(!f)return;var t0=Date.now();f.action='https://clients.eyetoad.com/lead/send.php';f.addEventListener('submit',function(e){if(Date.now()-t0<3000||(f._honey&&f._honey.value)){e.preventDefault();var m=document.getElementById('scx-form-msg');if(m)m.textContent='One moment, please check your details and try again.';}});if(/[?&]sent=1/.test(location.search)){var m=document.getElementById('scx-form-msg');if(m)m.textContent='Thanks, we got your request. We will reply within one business day.';}})();</script>
 </div></section>
 <section id="faq" aria-labelledby="faq-h"><div class="scx-w">
   <h2 id="faq-h">Questions owners ask</h2>
@@ -506,8 +511,9 @@
   </div>
   <div class="footer-bottom">
     <p>&copy; 2026 SurflessonHonolulu.com &middot; All rights reserved</p>
-    <p class="powered-by">Powered by <a href="https://eyetoad.com" rel="nofollow" target="_blank">Eye To Ad Media</a> &middot; <a href="https://www.bigislandseo.com" target="_blank" rel="nofollow noopener">Hawaii SEO Agency &mdash; Big Island SEO</a></p>
+    <p class="powered-by">Powered by <a href="https://eyetoad.com" rel="nofollow noopener" target="_blank">Eye To Ad Media</a> &middot; <a href="https://www.bigislandseo.com" target="_blank" rel="nofollow noopener">Hawaii SEO Agency &mdash; Big Island SEO</a></p>
   </div>
+<div class="site-util" style="padding:14px 16px;text-align:center;font-size:14px;line-height:1.6"><a style="color:inherit;text-decoration:underline;display:inline-block;padding:8px 6px" href="/privacy/">Privacy</a> &middot; <a style="color:inherit;text-decoration:underline;display:inline-block;padding:8px 6px" href="/accessibility/">Accessibility</a></div>
 </footer>
 <script>try{
   document.addEventListener('DOMContentLoaded',function(){var fl=document.getElementById('_form_loaded');if(fl)fl.value=Date.now()});
@@ -523,7 +529,7 @@
 
 }catch(e){}</script>
 <script>try{
-/* Lead form + email plumbing: address assembled at runtime, FormSubmit AJAX */
+/* Lead form + email plumbing: address assembled at runtime, our lead server */
 (function(){
   var t0=Date.now();
   function addr(el){return atob(el.getAttribute('data-a'))+String.fromCharCode(64)+atob(el.getAttribute('data-b'));}
@@ -541,7 +547,7 @@
       var req=f.querySelectorAll('[required]');
       for(var i=0;i<req.length;i++){var r=req[i];var empty=(r.type==='checkbox'||r.type==='radio')?!r.checked:!String(r.value||'').trim();if(empty){say('Please fill in the required fields.');try{r.focus();}catch(e){}return;}}
       var btn=f.querySelector('[type="submit"]');if(btn)btn.disabled=true;
-      fetch('https://formsubmit.co/ajax/'+addr(f),{method:'POST',headers:{Accept:'application/json'},body:new FormData(f)})
+      fetch('https://clients.eyetoad.com/lead/send.php',{method:'POST',headers:{Accept:'application/json'},body:new FormData(f)})
         .then(function(res){if(!res.ok)throw new Error('bad');return res.json();})
         .then(function(j){if(j&&(j.success===false||j.success==='false'))throw new Error('bad');say("Sent. We'll get back to you shortly.",true);f.reset();})
         .catch(function(){say('That did not go through. Please call 1-800-481-8638.');})
