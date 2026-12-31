@@ -126,3 +126,11 @@ form.f{display:grid;gap:15px;background:#fff;border:1px solid var(--line);border
 @media(max-width:700px){.hero{min-height:560px;max-height:820px}.hero h1{font-size:min(17.2vw,84px);line-height:.9}.hero h1 .p{display:inline}.hero h1 .d{display:none}.scene img{object-position:50% 50%}.go{gap:10px}.go .btn{padding:14px 18px;font-size:18px}.go .call{padding:0 12px;font-size:16.5px}.lean{bottom:12px;justify-content:center}}
 @media(max-width:374px){.go .btn{padding:14px 13px;font-size:17px}.go .call{padding:0 10px;font-size:15.5px}}
 @media print{.top,.foot,.zw-foot,.btns,.phead .lead,.noprint{display:none!important}body{font-size:12pt}.phead{padding:0;background:none}}
+/* lesson calls go to the paid partner; the office line and forms are for advertisers */
+.tel span{display:flex;flex-direction:column;line-height:1.14}.tel small{font-size:12px;font-weight:650;color:var(--soft)}
+.go .call{flex-direction:column;align-items:flex-start;justify-content:center;line-height:1.14}.go .call small{font-size:13px;font-weight:650}
+.say{display:inline-block;margin:12px 0 0;padding:8px 12px;border-radius:6px;background:rgba(255,255,255,.92);color:var(--ink);font-size:15.5px;font-weight:600;line-height:1.35;max-width:27em}
+.only{background:var(--sun-l);border:2px solid var(--sun);border-radius:6px;padding:12px 14px;font-size:16.5px;line-height:1.45;margin:0}
+.book{background:var(--sun-l);border-top:3px solid var(--sun);padding:26px 0}.book p{margin:0;max-width:44em}.book .adtag{margin:0 0 4px}
+@media(max-width:480px){.tel small{font-size:11.5px}}
+@media print{.book{display:none!important}}

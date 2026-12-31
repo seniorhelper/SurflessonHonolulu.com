@@ -26,6 +26,7 @@
         var d = document.createElement("div"); d.className = "sent"; d.setAttribute("role", "status"); d.tabIndex = -1; d.textContent = f.getAttribute("data-done"); f.replaceWith(d); d.focus();
       }).catch(function () {
         busy = false; btn.disabled = false; btn.textContent = label; note.className = "msg err"; note.textContent = "That did not send. Your message is still here, so you can try again.";
+        var rt = f.querySelector(".lead-rescue a[href^='tel:']"); if (rt) { rt.href = "tel:+18004818638"; rt.textContent = "call 1-800-481-8638"; }
       });
     });
   });
