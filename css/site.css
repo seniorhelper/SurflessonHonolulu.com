@@ -133,4 +133,7 @@ form.f{display:grid;gap:15px;background:#fff;border:1px solid var(--line);border
 .only{background:var(--sun-l);border:2px solid var(--sun);border-radius:6px;padding:12px 14px;font-size:16.5px;line-height:1.45;margin:0}
 .book{background:var(--sun-l);border-top:3px solid var(--sun);padding:26px 0}.book p{margin:0;max-width:44em}.book .adtag{margin:0 0 4px}
 @media(max-width:480px){.tel small{font-size:11.5px}}
+.foot a[href^="tel:"]{white-space:nowrap}
+/* guide pages: keep the side padding on phones */
+@media(max-width:900px){.art{padding-left:var(--pad);padding-right:var(--pad)}}
 @media print{.book{display:none!important}}
